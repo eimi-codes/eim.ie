@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://eim.ie/sitemap.xml

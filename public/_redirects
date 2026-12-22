@@ -1,4 +1,5 @@
 / /index.htm 200
+/index.htm / 301
 /index / 301
 /index.html / 301
 /home / 301
@@ -24,6 +25,12 @@
 /img/eimi-avatar_irish-flag.png /img/profile/eimi-avatar-irish-tricolour.jpg 301
 /img/EmaR_26_square.png /img/branding/eimi-monogram.png 301
 
+/projects /projects.htm 301
+/projects/ /projects.htm 301
+/projects.html /projects.htm 301
+/tionscadail /projects.htm 301
+/tionscadail/ /projects.htm 301
+
 /gallery /gallery.htm 301
 /gallery/ /gallery.htm 301
 /gallery.html /gallery.htm 301
@@ -40,6 +47,7 @@
 
 /posts /posts.htm 301
 /posts/ /posts.htm 301
+/posts.html /posts.htm 301
 /posts/index.htm /posts.htm 301
 /posts/index.html /posts.htm 301
 /blog /posts.htm 301
@@ -135,6 +143,12 @@
 /posts/2025/just-autistic/index.htm /posts/2025/just-autistic.htm 301
 /posts/2025/just-autistic/index.html /posts/2025/just-autistic.htm 301
 
+/posts/2026/bainis-eim1 /posts/2026/bainis-eim1.htm 301
+/posts/2026/bainis-eim1/ /posts/2026/bainis-eim1.htm 301
+/posts/2026/bainis-eim1.html /posts/2026/bainis-eim1.htm 301
+/posts/2026/bainis-eim1/index.htm /posts/2026/bainis-eim1.htm 301
+/posts/2026/bainis-eim1/index.html /posts/2026/bainis-eim1.htm 301
+
 /posts/2026/eimi-fada /posts/2026/eimi-fada.htm 301
 /posts/2026/eimi-fada/ /posts/2026/eimi-fada.htm 301
 /posts/2026/eimi-fada.html /posts/2026/eimi-fada.htm 301
@@ -152,6 +166,12 @@
 /posts/2026/passbolt-to-vaultwarden.html /posts/2026/passbolt-to-vaultwarden.htm 301
 /posts/2026/passbolt-to-vaultwarden/index.htm /posts/2026/passbolt-to-vaultwarden.htm 301
 /posts/2026/passbolt-to-vaultwarden/index.html /posts/2026/passbolt-to-vaultwarden.htm 301
+
+/posts/2026/vga-to-quickdraw /posts/2026/vga-to-quickdraw.htm 301
+/posts/2026/vga-to-quickdraw/ /posts/2026/vga-to-quickdraw.htm 301
+/posts/2026/vga-to-quickdraw.html /posts/2026/vga-to-quickdraw.htm 301
+/posts/2026/vga-to-quickdraw/index.htm /posts/2026/vga-to-quickdraw.htm 301
+/posts/2026/vga-to-quickdraw/index.html /posts/2026/vga-to-quickdraw.htm 301
 
 /articles/getting-started /posts/2024/getting-started.htm 301
 /articles/getting-started/ /posts/2024/getting-started.htm 301

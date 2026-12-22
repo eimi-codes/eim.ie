@@ -77,6 +77,30 @@ There are no package dependencies. The build script uses Node.js to combine
 `src/pages/` with the shared includes and writes static `.htm` files to
 `public/`.
 
+### Léarscáil an tsuímh / Sitemap
+
+Gineann `npm run build` léarscáil an tsuímh go huathoibríoch. Is leor URL
+amháin do leathanach dátheangach.
+
+The build regenerates `public/sitemap.xml` from the current source pages.
+Keep the generated files in the patch alongside their sources. Run `npm test`
+to check the sitemap, redirects and crawler configuration.
+
+- Give each indexable page one absolute canonical URL under `https://eim.ie/`.
+  Use `/` for the homepage and the exact `.htm` path elsewhere. Keep the
+  Open Graph and structured data URLs aligned. Keep Gaeilge first on
+  bilingual pages. English sections on the same page share its URL.
+- Pages marked `noindex` or `none` and literal redirects in `public/_redirects`
+  are excluded. The homepage's 200 rewrite stays indexable. Extend the
+  redirect matcher before adding wildcard or parameterised rules.
+- Static files outside the source pages, including both email signatures,
+  stay out of the sitemap. Leave them crawlable so their robots tags work.
+  Only use modification dates if reliable per-page dates become available.
+
+`public/robots.txt` advertises the sitemap. Cloudflare may prepend managed
+directives. After publishing, check both root files on eim.ie and confirm
+the live robots policy and sitemap link.
+
 ## 🧪 Rith go háitiúil / Run Locally
 
 Build the site, then open `public/index.htm`, or serve the folder:

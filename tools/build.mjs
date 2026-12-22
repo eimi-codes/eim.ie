@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { createSitemap } from "./sitemap.mjs";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourceDir = path.join(rootDir, "src", "pages");
@@ -12,6 +13,7 @@ const includeCache = new Map();
 
 async function main() {
   const pages = await findPages(sourceDir);
+  const sitemapPages = [];
   const assetVersions = {
     settings: await fileVersion(path.join(outputDir, "site-settings.js")),
     style: await fileVersion(path.join(outputDir, "style.css")),
@@ -22,12 +24,17 @@ async function main() {
     const outputPath = path.join(outputDir, relPath);
     const source = await fs.readFile(sourcePath, "utf8");
     const page = parsePage(source, sourcePath, assetVersions);
+    sitemapPages.push({ file: relPath.split(path.sep).join("/"), head: page.head });
     const rendered = await renderLayout(page, outputPath);
 
     await fs.mkdir(path.dirname(outputPath), { recursive: true });
     await fs.writeFile(outputPath, rendered, "utf8");
     console.log(`built ${path.relative(rootDir, outputPath)}`);
   }
+
+  const rules = await fs.readFile(path.join(outputDir, "_redirects"), "utf8");
+  await fs.writeFile(path.join(outputDir, "sitemap.xml"), createSitemap(sitemapPages, rules));
+  console.log("built public/sitemap.xml");
 
   // Keep the historical underscore URL working while the hyphenated filename
   // remains the canonical, user-facing email-signature page.
