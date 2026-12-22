@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Éimí Mhic an Ridire — Postanna | Posts</title>
+  <id>https://eim.ie/atom.xml</id>
+  <link href="https://eim.ie/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://eim.ie/posts.htm" rel="alternate"/>
+  <author><name>Éimí Mhic an Ridire</name></author>
+  <updated>2026-12-22T00:00:00.000Z</updated>
+  <entry>
+    <title>Éimí Mhic an Ridire agus bainis EIM1 | Éimí Mhic an Ridire and the EIM1 wedding</title>
+    <id>https://eim.ie/posts/2026/bainis-eim1.htm</id>
+    <link href="https://eim.ie/posts/2026/bainis-eim1.htm"/>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <summary>Ráiteas aoireach faoi bhainis EIM1. “Ní bhfuair mé cuireadh fiú.” | A satirical statement on the EIM1 wedding. “I didn’t even get an invitation.”</summary>
+  </entry>
+  <entry>
+    <title>Ó VGA go QuickDraw | Porting VGAPride to Mac OS 9</title>
+    <id>https://eim.ie/posts/2026/vga-to-quickdraw.htm</id>
+    <link href="https://eim.ie/posts/2026/vga-to-quickdraw.htm"/>
+    <updated>2026-07-02T00:00:00.000Z</updated>
+    <published>2026-07-02T00:00:00.000Z</published>
+    <summary>How I ported Alice Averlong&apos;s MS-DOS pride-flag viewer to classic Mac OS, using QuickDraw, PowerPC, and Retro68.</summary>
+  </entry>
+  <entry>
+    <title>EUPL, as Gaeilge</title>
+    <id>https://eim.ie/posts/2026/eupl-as-gaeilge.htm</id>
+    <link href="https://eim.ie/posts/2026/eupl-as-gaeilge.htm"/>
+    <updated>2026-04-19T00:00:00.000Z</updated>
+    <published>2026-04-19T00:00:00.000Z</published>
+    <summary>An tAistriúchán atá ar Iarraidh - EUPL and the Irish language</summary>
+  </entry>
+  <entry>
+    <title>Éimí atá orm, ní hEimi | It&apos;s Éimí, not Eimi</title>
+    <id>https://eim.ie/posts/2026/eimi-fada.htm</id>
+    <link href="https://eim.ie/posts/2026/eimi-fada.htm"/>
+    <updated>2026-09-23T00:00:00.000Z</updated>
+    <published>2026-03-03T00:00:00.000Z</published>
+    <summary>Tá dhá fhada san ainm Éimí. Seo an fáth a bhfuil siad tábhachtach agus conas iad a chlóscríobh. Éimí has two fadas. Why they matter, and how to type them.</summary>
+  </entry>
+  <entry>
+    <title>Aistriú ó Passbolt go Vaultwarden | Passbolt to Vaultwarden</title>
+    <id>https://eim.ie/posts/2026/passbolt-to-vaultwarden.htm</id>
+    <link href="https://eim.ie/posts/2026/passbolt-to-vaultwarden.htm"/>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>A user-focused guide to moving your passwords from Passbolt to Vaultwarden, with safety tips and step-by-step instructions.</summary>
+  </entry>
+  <entry>
+    <title>Díchumasaithe agus Diúltaithe | Disabled and Denied</title>
+    <id>https://eim.ie/posts/2025/disabled-and-denied.htm</id>
+    <link href="https://eim.ie/posts/2025/disabled-and-denied.htm"/>
+    <updated>2025-11-12T00:00:00.000Z</updated>
+    <published>2025-11-12T00:00:00.000Z</published>
+    <summary>Accessible Public Transport in Scotland is a second-class experience</summary>
+  </entry>
+  <entry>
+    <title>Táim Díreach Uathaíoch | I&apos;m Just Autistic</title>
+    <id>https://eim.ie/posts/2025/just-autistic.htm</id>
+    <link href="https://eim.ie/posts/2025/just-autistic.htm"/>
+    <updated>2025-08-14T00:00:00.000Z</updated>
+    <published>2025-08-14T00:00:00.000Z</published>
+    <summary>I&apos;m Not High-Functioning or Low-Functioning. I&apos;m Just Autistic.</summary>
+  </entry>
+  <entry>
+    <title>Ag Tosú | Getting Started</title>
+    <id>https://eim.ie/posts/2024/getting-started.htm</id>
+    <link href="https://eim.ie/posts/2024/getting-started.htm"/>
+    <updated>2024-12-07T00:00:00.000Z</updated>
+    <published>2024-12-07T00:00:00.000Z</published>
+    <summary>The first post on eim.ie</summary>
+  </entry>
+</feed>

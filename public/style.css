@@ -1716,3 +1716,30 @@ pre {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Keep the original masthead and section bars when headings change level. */
+.site-title { font-weight: bold; }
+h1.sectionhead, h2.sectionhead {
+  margin: 0;
+  border-bottom: 0;
+  line-height: 1.4;
+}
+
+.post-title {
+  color: #CAC6F9;
+  color: var(--text-secondary);
+  font-size: 18px;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0 0 0.35em;
+}
+
+.related {
+  margin: 1.5em 0;
+  border-top: 1px solid #7A72BD;
+  border-color: var(--border);
+}
+.related h2 { font-size: 1.1em; margin-top: 0.75em; border: 0; }
+.related ul { padding-left: 1.3em; }
+.related li { margin-bottom: 0.5em; }
+.photo-frame a img { border: 0; }
