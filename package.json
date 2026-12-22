@@ -1,6 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "node tools/build.mjs"
+    "build": "node tools/build.mjs",
+    "test": "node --test tools/sitemap.test.mjs"
   }
 }
