@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Éimí Mhic an Ridire — forbróir gréasáin, tacadóir inrochtaineachta agus díograiseoir PowerPC. | Web developer, accessibility advocate and PowerPC enthusiast.">
 <meta name="keywords" content="Eimi, Éimí, Irish, Gaeilge, web design, accessibility, PowerPC, Apple, Aberdeen, Scotland">
-<link rel="stylesheet" href="/style.css?v=7f18abbce6b7" type="text/css">
+<link rel="stylesheet" href="/style.css?v=b545c59f2f50" type="text/css">
 <link rel="shortcut icon" href="/img/favicon/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png">
@@ -122,6 +122,8 @@
   ]
 }
 </script>
+<link rel="alternate" type="application/rss+xml" title="Postanna | Posts (RSS)" href="/rss.xml">
+<link rel="alternate" type="application/atom+xml" title="Postanna | Posts (Atom)" href="/atom.xml">
 <script src="/site-settings.js?v=ec8d0542787b"></script>
 </head>
 <body bgcolor="#1C3A2E" text="#EBF5EE" link="#CAC6F9" vlink="#CAC6F9" alink="#EBF5EE">
@@ -137,7 +139,7 @@
   <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="8" bgcolor="#142820">
   <tr>
     <td>
-      <h1 class="site-title irish-name" lang="ga">&Eacute;im&iacute; Mhic an Ridire</h1>
+      <div class="site-title irish-name" lang="ga">&Eacute;im&iacute; Mhic an Ridire</div>
       <font face="Atkinson Hyperlegible Next, Verdana, Arial" size="1" color="#CAC6F9" lang="ga">:: bean Ghr&eacute;as&aacute;in :: tacad&oacute;ir inrochtaineachta :: d&iacute;ograiseoir PowerPC ::</font><br>
       <font face="Atkinson Hyperlegible Next, Verdana, Arial" size="1" color="#CAC6F9" lang="en">:: web developer :: accessibility advocate :: PowerPC enthusiast ::</font>
     </td>
@@ -216,9 +218,10 @@
     <tr><td class="navbox">
       <font face="Atkinson Hyperlegible Next, Verdana, Arial" size="1" color="#CAC6F9"><b>:: <span lang="ga">N&Aacute;ISC</span> | <span lang="en">LINKS</span> ::</b></font><br>
       <a href="/" lang="ga">&#9658; Leathanach Baile <span lang="en">| Home</span></a>
+      <a href="now.htm" lang="ga">&#9658; Faoi láthair <span lang="en">| Now</span></a>
       <a href="projects.htm" lang="ga">&#9658; Tionscadail <span lang="en">| Projects</span></a>
-      <a href="gallery.htm" lang="ga">&#9658; Gail&eacute;ire <span lang="en">| Gallery</span></a>
-      <a href="posts.htm" lang="ga">&#9658; Gach Postanna <span lang="en">| All Posts</span></a>
+      <a href="gallery.htm" lang="ga">&#9658; Gaileara&iacute; <span lang="en">| Gallery</span></a>
+      <a href="posts.htm" lang="ga">&#9658; Gach post <span lang="en">| All Posts</span></a>
     </td></tr>
     </table><br>
     <table role="presentation" width="145" border="0" cellspacing="0" cellpadding="0">
@@ -248,19 +251,19 @@
 
   </td>
 
-  <td>
+  <td id="main-content" role="main" tabindex="-1">
     <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
-    <tr><td class="contentbox" id="main-content" role="main">
-      <div class="sectionhead">:: <span lang="ga">Dia daoibh!</span> | <span lang="en">Hello!</span> ::</div>
+    <tr><td class="contentbox">
+      <h1 class="sectionhead">:: <span lang="ga">Dia daoibh!</span> | <span lang="en">Hello!</span> ::</h1>
       <div class="contentinner">
         <figure class="profile-portraits" aria-labelledby="profile-portraits-caption">
           <div class="profile-portrait">
-            <img src="/img/profile/eimi-avatar-irish-tricolour.jpg" alt="L&eacute;ar&aacute;id choimisi&uacute;naithe d&rsquo;&Eacute;im&iacute;, &uacute;s&aacute;ideoir cathaoireach rotha&iacute; le cluasa sionnaigh, os comhair thr&iacute;dhathach na h&Eacute;ireann" width="2048" height="2048" decoding="async">
+            <img data-original="/img/profile/eimi-avatar-irish-tricolour.jpg" src="/img/thumbs/eimi-avatar-irish-tricolour-160.jpg" srcset="/img/thumbs/eimi-avatar-irish-tricolour-160.jpg 160w, /img/thumbs/eimi-avatar-irish-tricolour-320.jpg 320w" sizes="150px" alt="L&eacute;ar&aacute;id choimisi&uacute;naithe d&rsquo;&Eacute;im&iacute;, &uacute;s&aacute;ideoir cathaoireach rotha&iacute; le cluasa sionnaigh, os comhair thr&iacute;dhathach na h&Eacute;ireann" width="160" height="160" decoding="async">
             <span lang="ga">Bratach na h&Eacute;ireann</span>
             <span lang="en">Irish tricolour</span>
           </div>
           <div class="profile-portrait">
-            <img src="/img/profile/eimi-avatar-bisexual-pride.jpg" alt="Commissioned illustration of &Eacute;im&iacute;, a fox-eared wheelchair user, against the bisexual pride flag" width="2048" height="2048" loading="lazy" decoding="async">
+            <img data-original="/img/profile/eimi-avatar-bisexual-pride.jpg" src="/img/thumbs/eimi-avatar-bisexual-pride-160.jpg" srcset="/img/thumbs/eimi-avatar-bisexual-pride-160.jpg 160w, /img/thumbs/eimi-avatar-bisexual-pride-320.jpg 320w" sizes="150px" lang="en" alt="Commissioned illustration of &Eacute;im&iacute;, a fox-eared wheelchair user, against the bisexual pride flag" width="160" height="160" loading="lazy" decoding="async">
             <span lang="ga">Bratach an bhr&oacute;id dh&eacute;ghn&eacute;asaigh</span>
             <span lang="en">Bisexual pride</span>
           </div>
@@ -273,15 +276,15 @@
         <div class="home-bio">
           <section class="bio-language" lang="ga" aria-labelledby="bio-ga-title">
             <h2 class="bio-language-title" id="bio-ga-title">Gaeilge</h2>
-            <p>Is mise <b class="irish-name">&Eacute;im&iacute; Mhic an Ridire</b>, bean &Eacute;ireannach 28 bliain d&rsquo;aois at&aacute; ina c&oacute;na&iacute; in Oirthuaisceart na hAlban.</p>
+            <p>Is mise <b class="irish-name">&Eacute;im&iacute; Mhic an Ridire</b>, bean &Eacute;ireannach 29 bliain d&rsquo;aois, agus t&aacute; m&eacute; i mo ch&oacute;na&iacute; in oirthuaisceart na hAlban.</p>
             <p>T&aacute; staid&eacute;ar &aacute; dh&eacute;anamh agam faoi l&aacute;thair ar an L&eacute;ann &Eacute;ireannach in <b>Ollscoil na Gaillimhe</b>, agus t&aacute;im f&oacute;s ag foghlaim na Gaeilge. Roimhe seo, rinne m&eacute; staid&eacute;ar ar R&iacute;omhaireacht agus TF san Ollscoil Oscailte.</p>
-            <p>T&aacute; mo phaisean maidir le heisp&eacute;iris dhigiteacha at&aacute; inrochtana go f&iacute;rinneach a chruth&uacute; bunaithe ar mo dhearcadh f&eacute;in mar &uacute;s&aacute;ideoir cathaoireacha rota&iacute; neurod&iacute;orthach le Siondr&oacute;m Ehlers Danlos agus Neamhord N&eacute;areola&iacute;och Feidhmi&uacute;il.</p>
-            <p>Nuair nach bhfuilim ag obair ar theicneola&iacute;ocht nua-aimseartha, is br&eacute;a liom bheith ag pl&eacute; le mo bhaili&uacute;ch&aacute;n de r&iacute;omhair&iacute; Apple r&eacute; PowerPC &mdash; G3 iMac, G3 iBook agus G4 iBook &mdash; a ritheann Mac OS 9.2, 10.0 agus 10.4.</p>
+            <p>T&aacute; mo phaisean maidir le heisp&eacute;iris dhigiteacha at&aacute; inrochtana go f&iacute;rinneach a chruth&uacute; bunaithe ar mo dhearcadh f&eacute;in mar &uacute;s&aacute;ideoir cathaoireach rotha&iacute; n&eacute;ara-&eacute;ags&uacute;il le Siondr&oacute;m Ehlers Danlos agus Neamhord N&eacute;areola&iacute;och Feidhmi&uacute;il.</p>
+            <p>Nuair nach bhfuilim ag obair ar theicneola&iacute;ocht nua-aimseartha, is bre&aacute; liom a bheith ag pl&eacute; le mo bhaili&uacute;ch&aacute;n de r&iacute;omhair&iacute; Apple r&eacute; PowerPC &mdash; G3 iMac, G3 iBook agus G4 iBook &mdash; a ritheann Mac OS 9.2, 10.0 agus 10.4.</p>
           </section>
 
           <section class="bio-language bilingual-en" lang="en" aria-labelledby="bio-en-title">
             <h2 class="bio-language-title" id="bio-en-title">English</h2>
-            <p>I&rsquo;m <b class="irish-name" lang="ga">&Eacute;im&iacute; Mhic an Ridire</b>, a 28-year-old Irish woman living in the North East of Scotland.</p>
+            <p>I&rsquo;m <b class="irish-name" lang="ga">&Eacute;im&iacute; Mhic an Ridire</b>, a 29-year-old Irish woman living in the North East of Scotland.</p>
             <p>I&rsquo;m currently studying <b>Irish Studies at the University of Galway</b>, and I&rsquo;m still learning Irish. I previously studied Computing &amp; IT at the Open University.</p>
             <p>My passion for creating truly accessible digital experiences is grounded in my own perspective as a neurodivergent wheelchair user with hypermobile Ehlers&ndash;Danlos Syndrome and Functional Neurological Disorder.</p>
             <p>When I&rsquo;m not working on modern tech, I love tinkering with my collection of PowerPC-era Apple machines &mdash; a G3 iMac, G3 iBook and G4 iBook &mdash; running Mac OS 9.2, 10.0 and 10.4.</p>
@@ -295,7 +298,7 @@
 
     <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
     <tr><td class="contentbox">
-      <div class="sectionhead">:: <span lang="ga">Na Postanna is D&eacute;ana&iacute;</span> | <span lang="en">Latest Posts</span> ::</div>
+      <h2 class="sectionhead">:: <span lang="ga">Na Postanna is D&eacute;ana&iacute;</span> | <span lang="en">Latest Posts</span> ::</h2>
       <div class="contentinner">
 
         <div class="postitem">
@@ -364,7 +367,7 @@
 
         <br>
         <font face="Atkinson Hyperlegible Next, Verdana, Arial" size="1">
-          <a href="posts.htm">[ <span lang="ga">Gach postanna &raquo;</span> | <span lang="en">View all posts &raquo;</span> ]</a>
+          <a href="posts.htm">[ <span lang="ga">Gach post &raquo;</span> | <span lang="en">View all posts &raquo;</span> ]</a>
         </font>
 
       </div>
@@ -383,10 +386,12 @@
     <span class="footer-text">
       &copy; 2026 <span class="irish-name" lang="ga">&Eacute;im&iacute; Mhic an Ridire</span> &nbsp;::&nbsp;
       <a href="/">eim.ie</a> &nbsp;::&nbsp;
-      <a href="attribution.htm" lang="ga">Bu&iacute;och&aacute;s <span lang="en">| Attribution</span></a> &nbsp;::&nbsp;
+      <a href="attribution.htm" lang="ga">Bu&iacute;ochas <span lang="en">| Attribution</span></a> &nbsp;::&nbsp;
       <a href="disclaimer.htm" lang="ga">S&eacute;anadh <span lang="en">| Disclaimer</span></a> &nbsp;::&nbsp;
+      <a href="rss.xml" type="application/rss+xml">RSS</a> &nbsp;::&nbsp;
+      <a href="atom.xml" type="application/atom+xml">Atom</a> &nbsp;::&nbsp;
       <span lang="ga">d&eacute;anta le gr&aacute; ar G3 iBook</span> | <span lang="en">crafted with love on a G3 iBook</span> :3 &nbsp;::&nbsp;
-      <a href="/eupl" lang="ga"><span lang="ga">faoi chead&uacute;nas EUPL</span> | <span lang="en">EUPL licensed</span></a>
+      <a href="posts/2026/eupl-as-gaeilge.htm" lang="ga"><span lang="ga">faoi chead&uacute;nas EUPL</span> | <span lang="en">EUPL licensed</span></a>
     </span>
   </td></tr>
   </table>

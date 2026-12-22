@@ -353,3 +353,11 @@
 /site.webmanifest /img/favicon/site.webmanifest 301
 /manifest.webmanifest /img/favicon/site.webmanifest 301
 /manifest.json /img/favicon/site.webmanifest 301
+
+/now /now.htm 301
+/now/ /now.htm 301
+/now.html /now.htm 301
+/faoi-lathair /now.htm 301
+/faoi-lathair/ /now.htm 301
+/feed /rss.xml 301
+/feed.xml /rss.xml 301

@@ -1,0 +1,32 @@
+name: Notify IndexNow after publication
+on:
+  push:
+    branches: [main]
+    paths: ['src/pages/**/*.htm']
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    if: github.repository == 'eimi-codes/eim.ie'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          sparse-checkout: |
+            src
+            tools
+            public
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run build
+      - run: npm test
+      - name: Wait for production and submit changed canonical pages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: node tools/indexnow.mjs

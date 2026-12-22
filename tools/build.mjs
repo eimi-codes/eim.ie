@@ -2,7 +2,9 @@ import fs from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { createSitemap } from "./sitemap.mjs";
+import { canonicalUrls, renderSitemap } from "./sitemap.mjs";
+import { createFeeds } from "./feeds.mjs";
+import { siteDate } from "./site-date.mjs";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourceDir = path.join(rootDir, "src", "pages");
@@ -14,6 +16,7 @@ const includeCache = new Map();
 async function main() {
   const pages = await findPages(sourceDir);
   const sitemapPages = [];
+  const dates = siteDate(rootDir);
   const assetVersions = {
     settings: await fileVersion(path.join(outputDir, "site-settings.js")),
     style: await fileVersion(path.join(outputDir, "style.css")),
@@ -21,11 +24,12 @@ async function main() {
 
   for (const sourcePath of pages) {
     const relPath = path.relative(sourceDir, sourcePath);
-    const outputPath = path.join(outputDir, relPath);
+    const outputPath = path.join(outputDir, relPath === "404.htm" ? "404.html" : relPath);
     const source = await fs.readFile(sourcePath, "utf8");
     const page = parsePage(source, sourcePath, assetVersions);
-    sitemapPages.push({ file: relPath.split(path.sep).join("/"), head: page.head });
-    const rendered = await renderLayout(page, outputPath);
+    sitemapPages.push({ file: relPath.split(path.sep).join("/"), head: page.head,
+      feedMonth: page.feedMonth, feedUpdated: page.feedUpdated });
+    const rendered = await renderLayout({ ...page, ...dates }, outputPath);
 
     await fs.mkdir(path.dirname(outputPath), { recursive: true });
     await fs.writeFile(outputPath, rendered, "utf8");
@@ -33,8 +37,12 @@ async function main() {
   }
 
   const rules = await fs.readFile(path.join(outputDir, "_redirects"), "utf8");
-  await fs.writeFile(path.join(outputDir, "sitemap.xml"), createSitemap(sitemapPages, rules));
-  console.log("built public/sitemap.xml");
+  const urls = canonicalUrls(sitemapPages, rules);
+  const { rss, atom } = createFeeds(sitemapPages, urls);
+  for (const [file, contents] of Object.entries({ "sitemap.xml": renderSitemap(urls), "rss.xml": rss, "atom.xml": atom })) {
+    await fs.writeFile(path.join(outputDir, file), contents);
+    console.log(`built public/${file}`);
+  }
 
   // Keep the historical underscore URL working while the hyphenated filename
   // remains the canonical, user-facing email-signature page.
@@ -90,10 +98,14 @@ function parsePage(source, sourcePath, assetVersions) {
   return {
     head: versionedHead.replace(
       /<\/head>$/i,
-      `<script src="/site-settings.js?v=${assetVersions.settings}"></script>\n</head>`,
+      `<link rel="alternate" type="application/rss+xml" title="Postanna | Posts (RSS)" href="/rss.xml">
+<link rel="alternate" type="application/atom+xml" title="Postanna | Posts (Atom)" href="/atom.xml">
+<script src="/site-settings.js?v=${assetVersions.settings}"></script>\n</head>`,
     ),
     content: trimOuterBlankLines(content),
     sidebarExtra,
+    feedMonth: attrs.feedMonth,
+    feedUpdated: attrs.feedUpdated,
     headerExtra: attrs.headerExtra ?? "",
   };
 }
@@ -152,7 +164,7 @@ async function renderLayout(page, outputPath) {
 
   return renderTemplate(layout, {
     ...page,
-    base,
+    base: path.basename(outputPath) === "404.html" ? "/" : base,
   });
 }
 

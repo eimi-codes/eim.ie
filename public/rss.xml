@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Éimí Mhic an Ridire — Postanna | Posts</title>
+    <link>https://eim.ie/posts.htm</link>
+    <description>Gaeilge, inrochtaineacht agus ríomhairí Mac | Irish, accessibility and classic Macs</description>
+    <atom:link href="https://eim.ie/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Éimí Mhic an Ridire agus bainis EIM1 | Éimí Mhic an Ridire and the EIM1 wedding</title>
+      <link>https://eim.ie/posts/2026/bainis-eim1.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2026/bainis-eim1.htm</guid>
+      <description>Ráiteas aoireach faoi bhainis EIM1. “Ní bhfuair mé cuireadh fiú.” | A satirical statement on the EIM1 wedding. “I didn’t even get an invitation.”</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ó VGA go QuickDraw | Porting VGAPride to Mac OS 9</title>
+      <link>https://eim.ie/posts/2026/vga-to-quickdraw.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2026/vga-to-quickdraw.htm</guid>
+      <description>How I ported Alice Averlong&apos;s MS-DOS pride-flag viewer to classic Mac OS, using QuickDraw, PowerPC, and Retro68.</description>
+      <pubDate>Thu, 02 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>EUPL, as Gaeilge</title>
+      <link>https://eim.ie/posts/2026/eupl-as-gaeilge.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2026/eupl-as-gaeilge.htm</guid>
+      <description>An tAistriúchán atá ar Iarraidh - EUPL and the Irish language</description>
+      <pubDate>Sun, 19 Apr 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Éimí atá orm, ní hEimi | It&apos;s Éimí, not Eimi</title>
+      <link>https://eim.ie/posts/2026/eimi-fada.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2026/eimi-fada.htm</guid>
+      <description>Tá dhá fhada san ainm Éimí. Seo an fáth a bhfuil siad tábhachtach agus conas iad a chlóscríobh. Éimí has two fadas. Why they matter, and how to type them.</description>
+      <pubDate>Tue, 03 Mar 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aistriú ó Passbolt go Vaultwarden | Passbolt to Vaultwarden</title>
+      <link>https://eim.ie/posts/2026/passbolt-to-vaultwarden.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2026/passbolt-to-vaultwarden.htm</guid>
+      <description>A user-focused guide to moving your passwords from Passbolt to Vaultwarden, with safety tips and step-by-step instructions.</description>
+    </item>
+    <item>
+      <title>Díchumasaithe agus Diúltaithe | Disabled and Denied</title>
+      <link>https://eim.ie/posts/2025/disabled-and-denied.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2025/disabled-and-denied.htm</guid>
+      <description>Accessible Public Transport in Scotland is a second-class experience</description>
+      <pubDate>Wed, 12 Nov 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Táim Díreach Uathaíoch | I&apos;m Just Autistic</title>
+      <link>https://eim.ie/posts/2025/just-autistic.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2025/just-autistic.htm</guid>
+      <description>I&apos;m Not High-Functioning or Low-Functioning. I&apos;m Just Autistic.</description>
+      <pubDate>Thu, 14 Aug 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ag Tosú | Getting Started</title>
+      <link>https://eim.ie/posts/2024/getting-started.htm</link>
+      <guid isPermaLink="true">https://eim.ie/posts/2024/getting-started.htm</guid>
+      <description>The first post on eim.ie</description>
+      <pubDate>Sat, 07 Dec 2024 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -101,6 +101,38 @@ to check the sitemap, redirects and crawler configuration.
 directives. After publishing, check both root files on eim.ie and confirm
 the live robots policy and sitemap link.
 
+### Fothaí agus dátaí / Feeds and dates
+
+The build writes RSS 2.0 and Atom summaries to `/rss.xml` and `/atom.xml`.
+For a new post, use the canonical URL in the BlogPosting JSON-LD, include
+`headline`, `description` and `datePublished`, and link to two related posts.
+Set `dateModified` for substantive updates. For an older post known only to
+the month, use `feedMonth` (YYYY-MM) and `feedUpdated` (YYYY-MM-DD) in front
+matter. This keeps the original day unspecified.
+
+The site-wide date uses the latest Git commit affecting the sources, style,
+settings or build script, in Dublin time. For a reproducible build without Git
+history, set `SOURCE_DATE_EPOCH` in seconds. Otherwise the fallback is today.
+Edit the dated personal update in `src/pages/now.htm` separately. The bilingual
+`src/pages/404.htm` builds to `public/404.html` for Cloudflare's 404 handling.
+
+### Mionsamhlacha / Thumbnails
+
+The home, gallery and projects pages use small baseline JPEGs in `src`.
+Modern browsers can choose larger copies from `srcset`. Keep the originals
+and the generated JPEGs in Git. To regenerate from `data-original`, install
+ImageMagick 7 and run `node tools/thumbnails.mjs` from the repository root.
+Use a new basename when replacing an image because image URLs are cached
+as immutable. Normal builds need only Node.js.
+
+### Fógraí / IndexNow
+
+After a push to main changes page sources, the IndexNow workflow builds and
+tests the site. It checks the public verification file `/indexnow.txt`, sitemap
+and changed canonical pages on eim.ie against the build before notifying
+IndexNow. A stale deployment times out without submitting. Local builds and PR
+previews never submit. The verification key is intentionally public.
+
 ## 🧪 Rith go háitiúil / Run Locally
 
 Build the site, then open `public/index.htm`, or serve the folder:

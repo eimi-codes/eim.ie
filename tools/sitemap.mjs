@@ -41,12 +41,12 @@ function redirectSources(rules) {
   return sources;
 }
 
-function escapeXml(text) {
+export function escapeXml(text) {
   return text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;").replaceAll("'", "&apos;");
 }
 
-export function createSitemap(pages, rules) {
+export function canonicalUrls(pages, rules) {
   const redirects = redirectSources(rules);
   const urls = new Set();
   for (const { file, head } of pages) {
@@ -68,6 +68,14 @@ export function createSitemap(pages, rules) {
   }
 
   if (!urls.size) throw new Error("No indexable pages for the sitemap");
+  return urls;
+}
+
+export function createSitemap(pages, rules) {
+  return renderSitemap(canonicalUrls(pages, rules));
+}
+
+export function renderSitemap(urls) {
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
